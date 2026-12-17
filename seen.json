@@ -1476,11 +1476,15 @@
 "olx:944107947",
 "domria:35261091",
 "domria:35260249",
-"domria:35259792"
+"domria:35259792",
+"olx:944171291",
+"domria:35261463",
+"domria:35261515",
+"rieltor:13323764"
 ],
 "failures": {
 "OLX": 0,
 "DIM.RIA": 0,
-"Rieltor.ua": 1
+"Rieltor.ua": 0
 }
 }
