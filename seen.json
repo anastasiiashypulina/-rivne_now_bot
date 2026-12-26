@@ -1625,11 +1625,15 @@
 "olx:944789450",
 "olx:932123777",
 "rieltor:13214174",
-"rieltor:13342615"
+"rieltor:13342615",
+"olx:944854678",
+"olx:934872041",
+"olx:944838987",
+"olx:944834547"
 ],
 "failures": {
 "OLX": 0,
 "DIM.RIA": 0,
-"Rieltor.ua": 0
+"Rieltor.ua": 1
 }
 }
