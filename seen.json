@@ -1723,11 +1723,13 @@
 "rieltor:13351173",
 "rieltor:13351127",
 "olx:913049948",
-"domria:35307979"
+"domria:35307979",
+"olx:945184382",
+"olx:945184183"
 ],
 "failures": {
 "OLX": 0,
 "DIM.RIA": 0,
-"Rieltor.ua": 0
+"Rieltor.ua": 1
 }
 }
